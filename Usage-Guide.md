@@ -142,4 +142,4 @@ If your library is hosted elsewhere, just add the repository under `craftlib.rep
 
 ## What’s Next?
 
-👉 Now that you know how to declare and use libraries, check out the **[Configuration Reference](Configuration.md)** to learn more about advanced options and internal mechanics.
+👉 Now that you know how to declare and use libraries, check out the **[Configuration Reference](Configuration-Reference)** to learn more about advanced options and internal mechanics.
