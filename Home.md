@@ -27,4 +27,4 @@ Whether you want to avoid shipping bulky “fat JARs” or load dependencies on 
 
 ## Ready to get started?
 
-Head over to the **[Installation Guide](Installation)** to set up CraftLib and start using it in your projects!
+Head over to the **[Installation Guide](Installation-Guide)** to set up CraftLib and start using it in your projects!
