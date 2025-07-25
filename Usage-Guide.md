@@ -1,4 +1,4 @@
-# 📖 Usage Guide
+# Usage Guide
 
 CraftLib empowers plugin developers to use external libraries as if they were bundled inside their plugin — without bloating the JAR or fighting with shading tools.
 
@@ -6,7 +6,7 @@ This guide walks you through how to declare, use, and manage your dependencies a
 
 ---
 
-## ✅ 1. Declaring Dependencies
+## 1. Declaring Dependencies
 
 Simply add a `craftlib` section in your `plugin.yml` file:
 
@@ -28,7 +28,7 @@ craftlib:
 
 ---
 
-## 🛠️ 2. Using the Libraries
+## 2. Using the Libraries
 
 Once declared, CraftLib will resolve and inject the libraries **before your plugin gets enabled**, so you can use them right away:
 
@@ -47,7 +47,7 @@ public class MyPlugin extends JavaPlugin {
 
 ---
 
-## 🔄 3. How and When it Works
+## 3. How and When it Works
 
 CraftLib operates fully during its `onLoad()` phase, before any dependent plugin's `onEnable()`.
 
@@ -68,7 +68,7 @@ CraftLib operates fully during its `onLoad()` phase, before any dependent plugin
 
 ---
 
-## 📦 4. Compiling Your Plugin
+## 4. Compiling Your Plugin
 
 At compile time, you still need to include your dependencies in your build system (Maven, Gradle, etc), but mark them as `provided` or `compileOnly` so they're **not bundled**:
 
@@ -94,7 +94,7 @@ CraftLib will handle the runtime part for you.
 
 ---
 
-## 🔓 5. JVM Compatibility
+## 5. JVM Compatibility
 
 CraftLib works on **Java 8+**, but on **Java 16 and above**, JVM module restrictions block reflective access to `URLClassLoader`.
 
@@ -116,7 +116,7 @@ This allows CraftLib to inject libraries directly into your plugin's classloader
 
 ---
 
-## 🌍 6. Repository Support
+## 6. Repository Support
 
 CraftLib supports any standard Maven-compatible repository. The following are included by default:
 
@@ -131,7 +131,7 @@ If your library is hosted elsewhere, just add the repository under `craftlib.rep
 
 ---
 
-## 🧠 Tips & Best Practices
+## Tips & Best Practices
 
 * Avoid using CraftLib for **native libraries** or those requiring complex JPMS access.
 * Keep each plugin’s dependencies isolated. Don’t rely on global/shared libraries.
@@ -140,6 +140,6 @@ If your library is hosted elsewhere, just add the repository under `craftlib.rep
 
 ---
 
-## 🚀 What’s Next?
+## What’s Next?
 
 👉 Now that you know how to declare and use libraries, check out the **[Configuration Reference](Configuration.md)** to learn more about advanced options and internal mechanics.
