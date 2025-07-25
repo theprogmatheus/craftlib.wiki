@@ -67,4 +67,4 @@ This flag allows CraftLib to inject dependencies cleanly and safely, fully isola
 
 ## Next Step
 
-Ready to see CraftLib in action? Head over to the **[Usage Guide](Usage)** to learn how to declare dependencies and use them in your code!
+Ready to see CraftLib in action? Head over to the **[Usage Guide](Usage-Guide)** to learn how to declare dependencies and use them in your code!
